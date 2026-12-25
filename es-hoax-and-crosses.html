@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es" data-page="play">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoax and Crosses, tres en raya con historia</title>
+<meta name="description" content="Tres en raya con historia. ¿Verdadero, falso o sin resolver? Gratis en el navegador y sin registro.">
+<link rel="canonical" href="https://playthearchive.org/es-hoax-and-crosses">
+<link rel="alternate" hreflang="en" href="https://playthearchive.org/hoax-and-crosses">
+<link rel="alternate" hreflang="de" href="https://playthearchive.org/de-hoax-and-crosses">
+<link rel="alternate" hreflang="es" href="https://playthearchive.org/es-hoax-and-crosses">
+<link rel="alternate" hreflang="fr" href="https://playthearchive.org/fr-hoax-and-crosses">
+<link rel="alternate" hreflang="el" href="https://playthearchive.org/el-hoax-and-crosses">
+<link rel="alternate" hreflang="zh-Hans" href="https://playthearchive.org/zh-hoax-and-crosses">
+<link rel="alternate" hreflang="pt-BR" href="https://playthearchive.org/pt-hoax-and-crosses">
+<link rel="alternate" hreflang="id" href="https://playthearchive.org/id-hoax-and-crosses">
+<link rel="alternate" hreflang="hi" href="https://playthearchive.org/hi-hoax-and-crosses">
+<link rel="alternate" hreflang="x-default" href="https://playthearchive.org/hoax-and-crosses">
+<meta property="og:title" content="Hoax and Crosses, tres en raya con historia">
+<meta property="og:description" content="Tres en raya con historia. ¿Verdadero, falso o sin resolver? Gratis en el navegador y sin registro.">
+<meta property="og:url" content="https://playthearchive.org/es-hoax-and-crosses">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://playthearchive.org/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/app.webmanifest">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header><a class="brand" href="/es" data-go="home">Play the Archive</a><button id="me"></button><label><span class="sr" data-t="lang">Idioma</span><select id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="el">Ελληνικά</option><option value="pt">Português</option><option value="id">Indonesia</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option></select></label><nav class="nav"><a href="/es-daily" data-go="daily" data-t="nd">Casos del día</a><a href="/es-hoax-and-crosses" data-go="play" aria-current="page">Hoax and Crosses</a><a href="/es-album" data-go="album" data-t="nab">Álbum</a></nav></header>
+<main data-p="play">
+  <section class="intro">
+    <h1>Hoax and Crosses</h1>
+    <p data-t="lead">Tres en raya, pero cada casilla esconde una historia del pasado. Decide si es verdadera, falsa o si sigue sin resolverse.</p>
+    <p id="rule">Si aciertas, la casilla es tuya. Si fallas, se la queda tu rival. Tres casillas seguidas en línea valen un punto, también en diagonal. Cada bando puede atacar una casilla rival por partida. Cuando no quedan casillas, gana el bando con más puntos. Si hay empate a puntos, gana quien tenga más casillas.</p>
+  </section>
+  <section class="play">
+    <div class="bar"><span id="turn" role="status"></span><b id="score"></b></div>
+    <div class="case" id="board"></div>
+    <div class="foe" id="foe" role="status"></div>
+    <div class="under"><button class="solid" id="again" data-t="newb">Nueva partida</button><span class="chip" id="chip"></span></div>
+  </section>
+  <section class="opts">
+    <label class="set"><span data-t="reg">Historias de</span><select id="reg"></select></label>
+    <div class="set"><span id="lb" data-t="board">Tablero</span><div class="modes" role="group" aria-labelledby="lb" id="size"><button data-v="4" data-t="bl">Larga, 4 × 4</button><button data-v="3" data-t="bq">Corta, 3 × 3</button></div></div>
+    <div class="set"><span id="lo" data-t="opp">Rival</span><div class="modes" role="group" aria-labelledby="lo" id="who"><button data-v="1" data-t="o1">Ordenador, fácil</button><button data-v="2" data-t="o2">Ordenador, medio</button><button data-v="3" data-t="o3">Ordenador, difícil</button><button data-v="0" data-t="o4">Dos personas, un dispositivo</button></div></div>
+  </section>
+</main>
+<dialog id="dlg" aria-labelledby="dh"><div class="sheet" id="sheet"></div></dialog>
+<footer><div><p data-t="f1">Las historias están contadas con nuestras propias palabras. Cada respuesta enlaza una fuente para que puedas comprobarla.</p><p data-t="f2">Sin cookies ni seguimiento. Tu progreso y tus ajustes se guardan en este navegador.</p><nav><a href="https://chatzistamatis.de/" data-t="made">Creado por Teofilos Chatzistamatis</a><a href="https://chatzistamatis.de/impressum.html">Impressum</a><a href="/privacy" data-t="pri">Privacidad</a></nav></div></footer>
+<script src="/core.js"></script>
+<script src="/play.js"></script>
+</body>
+</html>

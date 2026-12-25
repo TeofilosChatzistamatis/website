@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hi" data-lang="hi" data-page="play">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoax and Crosses, इतिहास वाला टिक-टैक-टो</title>
+<meta name="description" content="इतिहास वाला टिक-टैक-टो। कहानी सच है, झूठ है या अनसुलझी? ब्राउज़र में मुफ़्त, बिना पंजीकरण।">
+<link rel="canonical" href="https://playthearchive.org/hi-hoax-and-crosses">
+<link rel="alternate" hreflang="en" href="https://playthearchive.org/hoax-and-crosses">
+<link rel="alternate" hreflang="de" href="https://playthearchive.org/de-hoax-and-crosses">
+<link rel="alternate" hreflang="es" href="https://playthearchive.org/es-hoax-and-crosses">
+<link rel="alternate" hreflang="fr" href="https://playthearchive.org/fr-hoax-and-crosses">
+<link rel="alternate" hreflang="el" href="https://playthearchive.org/el-hoax-and-crosses">
+<link rel="alternate" hreflang="zh-Hans" href="https://playthearchive.org/zh-hoax-and-crosses">
+<link rel="alternate" hreflang="pt-BR" href="https://playthearchive.org/pt-hoax-and-crosses">
+<link rel="alternate" hreflang="id" href="https://playthearchive.org/id-hoax-and-crosses">
+<link rel="alternate" hreflang="hi" href="https://playthearchive.org/hi-hoax-and-crosses">
+<link rel="alternate" hreflang="x-default" href="https://playthearchive.org/hoax-and-crosses">
+<meta property="og:title" content="Hoax and Crosses, इतिहास वाला टिक-टैक-टो">
+<meta property="og:description" content="इतिहास वाला टिक-टैक-टो। कहानी सच है, झूठ है या अनसुलझी? ब्राउज़र में मुफ़्त, बिना पंजीकरण।">
+<meta property="og:url" content="https://playthearchive.org/hi-hoax-and-crosses">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://playthearchive.org/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/app.webmanifest">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header><a class="brand" href="/hi" data-go="home">Play the Archive</a><button id="me"></button><label><span class="sr" data-t="lang">भाषा</span><select id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="el">Ελληνικά</option><option value="pt">Português</option><option value="id">Indonesia</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option></select></label><nav class="nav"><a href="/hi-daily" data-go="daily" data-t="nd">आज की फ़ाइलें</a><a href="/hi-hoax-and-crosses" data-go="play" aria-current="page">Hoax and Crosses</a><a href="/hi-album" data-go="album" data-t="nab">एल्बम</a></nav></header>
+<main data-p="play">
+  <section class="intro">
+    <h1>Hoax and Crosses</h1>
+    <p data-t="lead">टिक-टैक-टो, जिसके हर ख़ाने में अतीत की एक कहानी छिपी है। बताइए कि वह सच है, झूठ है या अब तक अनसुलझी है।</p>
+    <p id="rule">सही जवाब पर ख़ाना आपका। ग़लत जवाब पर वह प्रतिद्वंद्वी को मिलता है। एक सीध में लगातार तीन ख़ानों पर एक अंक मिलता है, तिरछे भी। हर खेल में दोनों पक्ष सामने वाले के एक ख़ाने पर हमला कर सकते हैं। जब सारे ख़ाने भर जाएँ, तो ज़्यादा अंक वाला पक्ष जीतता है। अंक बराबर हों, तो ज़्यादा ख़ानों वाला जीतता है।</p>
+  </section>
+  <section class="play">
+    <div class="bar"><span id="turn" role="status"></span><b id="score"></b></div>
+    <div class="case" id="board"></div>
+    <div class="foe" id="foe" role="status"></div>
+    <div class="under"><button class="solid" id="again" data-t="newb">नया खेल</button><span class="chip" id="chip"></span></div>
+  </section>
+  <section class="opts">
+    <label class="set"><span data-t="reg">कहानियाँ कहाँ की</span><select id="reg"></select></label>
+    <div class="set"><span id="lb" data-t="board">बोर्ड</span><div class="modes" role="group" aria-labelledby="lb" id="size"><button data-v="4" data-t="bl">लंबा, 4 × 4</button><button data-v="3" data-t="bq">छोटा, 3 × 3</button></div></div>
+    <div class="set"><span id="lo" data-t="opp">प्रतिद्वंद्वी</span><div class="modes" role="group" aria-labelledby="lo" id="who"><button data-v="1" data-t="o1">कंप्यूटर, आसान</button><button data-v="2" data-t="o2">कंप्यूटर, मध्यम</button><button data-v="3" data-t="o3">कंप्यूटर, कठिन</button><button data-v="0" data-t="o4">दो लोग, एक डिवाइस</button></div></div>
+  </section>
+</main>
+<dialog id="dlg" aria-labelledby="dh"><div class="sheet" id="sheet"></div></dialog>
+<footer><div><p data-t="f1">कहानियाँ हमारे अपने शब्दों में हैं। हर जवाब के साथ स्रोत है, ताकि आप ख़ुद जाँच सकें।</p><p data-t="f2">न कुकीज़, न ट्रैकिंग। आपकी प्रगति और सेटिंग इसी ब्राउज़र में रहती हैं।</p><nav><a href="https://chatzistamatis.de/" data-t="made">निर्माता Teofilos Chatzistamatis</a><a href="https://chatzistamatis.de/impressum.html">Impressum</a><a href="/privacy" data-t="pri">गोपनीयता</a></nav></div></footer>
+<script src="/core.js"></script>
+<script src="/play.js"></script>
+</body>
+</html>
