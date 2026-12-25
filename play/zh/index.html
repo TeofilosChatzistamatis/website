@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-page="zh">
+<head>
+<meta charset="utf-8">
+<title>Hoax and Crosses 历史井字棋</title>
+<meta name="description" content="历史井字棋。这个故事是真的、假的，还是至今未解？浏览器免费游玩，无需注册。">
+<link rel="canonical" href="https://chatzistamatis.de/play/zh/">
+<link rel="alternate" hreflang="en" href="https://chatzistamatis.de/hoax-and-crosses.html">
+<link rel="alternate" hreflang="de" href="https://chatzistamatis.de/play/de/">
+<link rel="alternate" hreflang="es" href="https://chatzistamatis.de/play/es/">
+<link rel="alternate" hreflang="fr" href="https://chatzistamatis.de/play/fr/">
+<link rel="alternate" hreflang="el" href="https://chatzistamatis.de/play/el/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chatzistamatis.de/play/zh/">
+<link rel="alternate" hreflang="pt-BR" href="https://chatzistamatis.de/play/pt/">
+<link rel="alternate" hreflang="id" href="https://chatzistamatis.de/play/id/">
+<link rel="alternate" hreflang="hi" href="https://chatzistamatis.de/play/hi/">
+<link rel="alternate" hreflang="x-default" href="https://chatzistamatis.de/hoax-and-crosses.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/play/game.css"></head>
+<body>
+<header><button id="me"></button><label><span data-t="lang">语言</span><select id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="el">Ελληνικά</option><option value="pt">Português</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option></select></label></header>
+<main>
+  <section class="intro">
+    <h1>Hoax and Crosses</h1>
+    <p data-t="lead">井字棋，但每个格子里都藏着一个历史故事。请判断它是真的、假的，还是至今未解。</p>
+    <p id="rule">答对，格子归你。答错，格子归对手。每连成三子得一分，每局还可以攻击一次对手的格子。</p>
+  </section>
+  <section class="play">
+    <div class="bar"><span id="turn" role="status"></span><b id="score"></b></div>
+    <div class="case" id="board"></div>
+    <div class="under"><button class="solid" id="again" data-t="newb">新的一局</button><span class="chip" id="chip"></span></div>
+  </section>
+  <section class="opts">
+    <label class="set"><span data-t="reg">故事来自</span><select id="reg"></select></label>
+    <div class="set"><span id="lb" data-t="board">棋盘</span><div class="modes" role="group" aria-labelledby="lb" id="size"><button data-v="4" data-t="bl">长局 4 × 4</button><button data-v="3" data-t="bq">短局 3 × 3</button></div></div>
+    <div class="set"><span id="lo" data-t="opp">对手</span><div class="modes" role="group" aria-labelledby="lo" id="who"><button data-v="1" data-t="o1">实习记者</button><button data-v="2" data-t="o2">编辑</button><button data-v="3" data-t="o3">主编</button><button data-v="0" data-t="o4">双人对战</button></div></div>
+  </section>
+</main>
+<dialog id="dlg" aria-labelledby="dh"><div class="sheet" id="sheet"></div></dialog>
+<footer><div>
+  <p data-t="f1">故事均以我们自己的语言讲述。每个答案都附有来源，方便你自行查证。</p>
+  <p data-t="f2">不使用Cookie，也不跟踪。你的进度和设置只保存在此浏览器中。</p>
+  <nav><a href="/" data-t="made">作者 Teofilos Chatzistamatis</a><a href="/impressum.html" data-t="imp">网站信息与隐私</a></nav>
+</div></footer>
+<script src="/play/game.js"></script>
+</body>
+</html>

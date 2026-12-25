@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es" data-page="es">
+<head>
+<meta charset="utf-8">
+<title>Hoax and Crosses, tres en raya con historia</title>
+<meta name="description" content="Tres en raya con historia. ¿Verdadero, falso o sin resolver? Gratis en el navegador y sin registro.">
+<link rel="canonical" href="https://chatzistamatis.de/play/es/">
+<link rel="alternate" hreflang="en" href="https://chatzistamatis.de/hoax-and-crosses.html">
+<link rel="alternate" hreflang="de" href="https://chatzistamatis.de/play/de/">
+<link rel="alternate" hreflang="es" href="https://chatzistamatis.de/play/es/">
+<link rel="alternate" hreflang="fr" href="https://chatzistamatis.de/play/fr/">
+<link rel="alternate" hreflang="el" href="https://chatzistamatis.de/play/el/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chatzistamatis.de/play/zh/">
+<link rel="alternate" hreflang="pt-BR" href="https://chatzistamatis.de/play/pt/">
+<link rel="alternate" hreflang="id" href="https://chatzistamatis.de/play/id/">
+<link rel="alternate" hreflang="hi" href="https://chatzistamatis.de/play/hi/">
+<link rel="alternate" hreflang="x-default" href="https://chatzistamatis.de/hoax-and-crosses.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/play/game.css"></head>
+<body>
+<header><button id="me"></button><label><span data-t="lang">Idioma</span><select id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="el">Ελληνικά</option><option value="pt">Português</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option></select></label></header>
+<main>
+  <section class="intro">
+    <h1>Hoax and Crosses</h1>
+    <p data-t="lead">Tres en raya, pero cada casilla esconde una historia del pasado. Decide si es verdadera, falsa o si sigue sin resolverse.</p>
+    <p id="rule">Si aciertas, la casilla es tuya. Si fallas, se la queda tu rival. Cada línea de tres vale un punto y una vez por partida puedes atacar una casilla de tu rival.</p>
+  </section>
+  <section class="play">
+    <div class="bar"><span id="turn" role="status"></span><b id="score"></b></div>
+    <div class="case" id="board"></div>
+    <div class="under"><button class="solid" id="again" data-t="newb">Nueva partida</button><span class="chip" id="chip"></span></div>
+  </section>
+  <section class="opts">
+    <label class="set"><span data-t="reg">Historias de</span><select id="reg"></select></label>
+    <div class="set"><span id="lb" data-t="board">Tablero</span><div class="modes" role="group" aria-labelledby="lb" id="size"><button data-v="4" data-t="bl">Larga, 4 × 4</button><button data-v="3" data-t="bq">Corta, 3 × 3</button></div></div>
+    <div class="set"><span id="lo" data-t="opp">Rival</span><div class="modes" role="group" aria-labelledby="lo" id="who"><button data-v="1" data-t="o1">Becario</button><button data-v="2" data-t="o2">Redactor</button><button data-v="3" data-t="o3">Redactor jefe</button><button data-v="0" data-t="o4">Dos jugadores</button></div></div>
+  </section>
+</main>
+<dialog id="dlg" aria-labelledby="dh"><div class="sheet" id="sheet"></div></dialog>
+<footer><div>
+  <p data-t="f1">Las historias están contadas con nuestras propias palabras. Cada respuesta enlaza una fuente para que puedas comprobarla.</p>
+  <p data-t="f2">Sin cookies ni seguimiento. Tu progreso y tus ajustes se guardan en este navegador.</p>
+  <nav><a href="/" data-t="made">Creado por Teofilos Chatzistamatis</a><a href="/impressum.html" data-t="imp">Aviso legal y privacidad</a></nav>
+</div></footer>
+<script src="/play/game.js"></script>
+</body>
+</html>

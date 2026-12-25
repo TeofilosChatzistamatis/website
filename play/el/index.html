@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="el" data-page="el">
+<head>
+<meta charset="utf-8">
+<title>Hoax and Crosses, τρίλιζα με ιστορία</title>
+<meta name="description" content="Τρίλιζα με ιστορία. Αληθές, ψευδές ή ανεξιχνίαστο; Δωρεάν στον browser, χωρίς εγγραφή.">
+<link rel="canonical" href="https://chatzistamatis.de/play/el/">
+<link rel="alternate" hreflang="en" href="https://chatzistamatis.de/hoax-and-crosses.html">
+<link rel="alternate" hreflang="de" href="https://chatzistamatis.de/play/de/">
+<link rel="alternate" hreflang="es" href="https://chatzistamatis.de/play/es/">
+<link rel="alternate" hreflang="fr" href="https://chatzistamatis.de/play/fr/">
+<link rel="alternate" hreflang="el" href="https://chatzistamatis.de/play/el/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chatzistamatis.de/play/zh/">
+<link rel="alternate" hreflang="pt-BR" href="https://chatzistamatis.de/play/pt/">
+<link rel="alternate" hreflang="id" href="https://chatzistamatis.de/play/id/">
+<link rel="alternate" hreflang="hi" href="https://chatzistamatis.de/play/hi/">
+<link rel="alternate" hreflang="x-default" href="https://chatzistamatis.de/hoax-and-crosses.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/play/game.css"></head>
+<body>
+<header><button id="me"></button><label><span data-t="lang">Γλώσσα</span><select id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="el">Ελληνικά</option><option value="pt">Português</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option><option value="zh">简体中文</option></select></label></header>
+<main>
+  <section class="intro">
+    <h1>Hoax and Crosses</h1>
+    <p data-t="lead">Τρίλιζα, μόνο που κάθε τετράγωνο κρύβει μια ιστορία από το παρελθόν. Είναι αληθινή, ψεύτικη ή ακόμη ανεξιχνίαστη;</p>
+    <p id="rule">Αν απαντήσεις σωστά, το τετράγωνο είναι δικό σου. Αν κάνεις λάθος, το παίρνει ο αντίπαλος. Κάθε τριάδα στη σειρά δίνει έναν πόντο και μία φορά σε κάθε παιχνίδι μπορείς να επιτεθείς σε τετράγωνο του αντιπάλου.</p>
+  </section>
+  <section class="play">
+    <div class="bar"><span id="turn" role="status"></span><b id="score"></b></div>
+    <div class="case" id="board"></div>
+    <div class="under"><button class="solid" id="again" data-t="newb">Νέο παιχνίδι</button><span class="chip" id="chip"></span></div>
+  </section>
+  <section class="opts">
+    <label class="set"><span data-t="reg">Ιστορίες από</span><select id="reg"></select></label>
+    <div class="set"><span id="lb" data-t="board">Ταμπλό</span><div class="modes" role="group" aria-labelledby="lb" id="size"><button data-v="4" data-t="bl">Μεγάλο, 4 × 4</button><button data-v="3" data-t="bq">Σύντομο, 3 × 3</button></div></div>
+    <div class="set"><span id="lo" data-t="opp">Αντίπαλος</span><div class="modes" role="group" aria-labelledby="lo" id="who"><button data-v="1" data-t="o1">Μαθητευόμενος</button><button data-v="2" data-t="o2">Συντάκτης</button><button data-v="3" data-t="o3">Αρχισυντάκτης</button><button data-v="0" data-t="o4">Δύο παίκτες</button></div></div>
+  </section>
+</main>
+<dialog id="dlg" aria-labelledby="dh"><div class="sheet" id="sheet"></div></dialog>
+<footer><div>
+  <p data-t="f1">Οι ιστορίες είναι γραμμένες με δικά μας λόγια. Κάθε απάντηση παραπέμπει σε πηγή για να την ελέγξεις.</p>
+  <p data-t="f2">Χωρίς cookies και χωρίς παρακολούθηση. Η πρόοδος και οι ρυθμίσεις μένουν σε αυτόν τον browser.</p>
+  <nav><a href="/" data-t="made">Από τον Teofilos Chatzistamatis</a><a href="/impressum.html" data-t="imp">Στοιχεία και απόρρητο</a></nav>
+</div></footer>
+<script src="/play/game.js"></script>
+</body>
+</html>
